@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>學科小知識大冒險</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="libraries/p5.min.js"></script>
+    <!-- p5.sound 先停用：直接點開檔案、或手機用 http://電腦IP 測試時，它會讓遊戲卡在 Loading。
+         目前音效由 js/sfx.js 產生，不需要它。
+    <script src="libraries/p5.sound.min.js"></script> -->
+    <script src="libraries/three.min.js"></script>
+  </head>
+
+  <body>
+    <canvas id="map3d"></canvas>          <!-- three.js 的 3D 地圖 -->
+    <div id="p5box"></div>                <!-- p5.js 的畫布：劇情、小遊戲、小地圖 -->
+    <div id="ui"></div>                   <!-- 對話框、題目、按鈕 -->
+    <div id="fade"></div>
+
+    <!-- 文本與題庫（想改內容改這兩個） -->
+    <script src="data/questions.js"></script>
+    <script src="data/story.js"></script>
+    <!-- 程式 -->
+    <script src="js/sfx.js"></script>
+    <script src="js/sprites.js"></script>
+    <script src="js/save.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/games.js"></script>
+    <script src="js/battle.js"></script>
+    <script src="scene.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
